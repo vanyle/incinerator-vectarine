@@ -1,0 +1,9 @@
+title = "Incinerator"
+main_script_path = "scripts/game.luau"
+logo_path = ""
+description = ""
+tags = []
+plugins = []
+loading_animation = "pixel"
+default_screen_width = 1200
+default_screen_height = 720
